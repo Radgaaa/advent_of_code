@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/2026/" />
+  <Folder Name="/2026/src/">
+    <Project Path="2026/src/AdventOfCode2026/AdventOfCode2026.csproj" />
+  </Folder>
+  <Folder Name="/2026/tests/">
+    <Project Path="2026/tests/AdventOfCode2026.Tests/AdventOfCode2026.Tests.csproj" />
+  </Folder>
+</Solution>

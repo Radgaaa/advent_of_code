@@ -1,0 +1,4 @@
+bin/
+obj/
+**/inp/day*.txt
+!**/inp/*.example.txt
